@@ -10,7 +10,7 @@ Vibing with AI agents and building practical open-source tools for other develop
 - [`ajazz-ak820-pro-ch584-firmware`](https://github.com/Rionelai/ajazz-ak820-pro-ch584-firmware) — Open-source firmware and unbrick tools for the AJAZZ AK820 PRO (CH584 / CH32V006)
 
 ### What I'm Working On
-- [`android-ip-camera`](https://github.com/Rionelai/android-ip-camera) — Backporting `DigitallyRefined/android-ip-camera` so it runs on Android 6
+- [`android-ip-camera` (`android-6-legacy`)](https://github.com/Rionelai/android-ip-camera/tree/android-6-legacy) — Backporting `DigitallyRefined/android-ip-camera` so it runs on Android 6
 - Portable hardware diagnostics for checking used PCs and laptops
 - Self-hosted AI agent workflows
 
