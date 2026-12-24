@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="./cat.jpg" width="220" alt="Black cat" />
-</div>
+<p align="center">
+  <img src="./cat.jpg" width="100%" alt="Black cat" />
+</p>
 
 # Hey, I'm Rionela 👋
 
