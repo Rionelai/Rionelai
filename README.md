@@ -6,10 +6,13 @@
 
 Vibing with AI agents and building practical open-source tools for other developers.
 
-### What I'm On
+### Finished Projects
+- [`ajazz-ak820-pro-ch584-firmware`](https://github.com/Rionelai/ajazz-ak820-pro-ch584-firmware) — Open-source firmware and unbrick tools for the AJAZZ AK820 PRO (CH584 / CH32V006)
+
+### What I'm Working On
+- [`android-ip-camera`](https://github.com/Rionelai/android-ip-camera) — Backporting `DigitallyRefined/android-ip-camera` so it runs on Android 6
 - Portable hardware diagnostics for checking used PCs and laptops
-- Console hardware tinkering and firmware utilities
 - Self-hosted AI agent workflows
 
-### Stack
-`Rust` · `Python` · `PowerShell` · `Linux` · `Windows` · `Git`
+### Stack & Hardware
+`Windows` · `Linux` · `Git` · `Soldering & Board Work` · `Xbox 360 RGH` · `PC Building & Repair`
